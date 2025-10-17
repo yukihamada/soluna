@@ -1,0 +1,4 @@
+date,attendees_total,participants_roles,participation_rate,waste_total_kg,waste_diverted_kg,waste_diversion_rate,energy_total_kWh,energy_renewable_kWh,renewable_share,medical_incidents_total,med_minor,med_moderate,med_severe,incident_rate_per_1k,accessibility_requests,accessibility_satisfied,accessibility_satisfaction_rate,avg_water_wait_min,avg_security_wait_min,lost_and_found_cases,consent_reports,harassment_reports
+2025-08-22,18000,6400,0.35555555555555557,5200,3400,0.6538461538461539,32000,9000,0.28125,42,34,7,1,2.3333333333333335,210,196,0.9333333333333333,6.5,7.8,58,4,2
+2025-08-23,22000,7800,0.35454545454545455,6100,4100,0.6721311475409836,36000,11000,0.3055555555555556,53,41,10,2,2.409090909090909,238,224,0.9411764705882353,7.2,8.1,63,5,3
+2025-08-24,20000,7200,0.36,5400,3600,0.6666666666666666,34000,10000,0.29411764705882354,48,37,9,2,2.4,227,214,0.9427312775330396,6.9,8.0,61,3,2

@@ -1,0 +1,3 @@
+hazard,scenario,likelihood_1to5,severity_1to5,risk_score_auto,mitigation,owner,due_date,status
+強風,テント・装飾の転倒,3,4,=C2*D2,固定強化・閾値で停止,Sustainability,YYYY-MM-DD,draft
+熱中症,高温・直射,4,3,=C3*D3,給水所/ミスト/案内,Safety,YYYY-MM-DD,draft

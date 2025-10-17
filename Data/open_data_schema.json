@@ -1,0 +1,102 @@
+{
+  "dataset": "soluna_public_kpis",
+  "fields": [
+    {
+      "name": "date",
+      "type": "date"
+    },
+    {
+      "name": "attendees_total",
+      "type": "integer"
+    },
+    {
+      "name": "participants_roles",
+      "type": "integer"
+    },
+    {
+      "name": "participation_rate",
+      "type": "number",
+      "description": "participants_roles / attendees_total"
+    },
+    {
+      "name": "waste_total_kg",
+      "type": "number"
+    },
+    {
+      "name": "waste_diverted_kg",
+      "type": "number"
+    },
+    {
+      "name": "waste_diversion_rate",
+      "type": "number"
+    },
+    {
+      "name": "energy_total_kWh",
+      "type": "number"
+    },
+    {
+      "name": "energy_renewable_kWh",
+      "type": "number"
+    },
+    {
+      "name": "renewable_share",
+      "type": "number"
+    },
+    {
+      "name": "medical_incidents_total",
+      "type": "integer"
+    },
+    {
+      "name": "med_minor",
+      "type": "integer"
+    },
+    {
+      "name": "med_moderate",
+      "type": "integer"
+    },
+    {
+      "name": "med_severe",
+      "type": "integer"
+    },
+    {
+      "name": "incident_rate_per_1k",
+      "type": "number"
+    },
+    {
+      "name": "accessibility_requests",
+      "type": "integer"
+    },
+    {
+      "name": "accessibility_satisfied",
+      "type": "integer"
+    },
+    {
+      "name": "accessibility_satisfaction_rate",
+      "type": "number"
+    },
+    {
+      "name": "avg_water_wait_min",
+      "type": "number"
+    },
+    {
+      "name": "avg_security_wait_min",
+      "type": "number"
+    },
+    {
+      "name": "lost_and_found_cases",
+      "type": "integer"
+    },
+    {
+      "name": "consent_reports",
+      "type": "integer"
+    },
+    {
+      "name": "harassment_reports",
+      "type": "integer"
+    }
+  ],
+  "anonymization": {
+    "k_anonymity_threshold": 10,
+    "notes": "個人特定につながるデータは公開しない。群計のみ。"
+  }
+}
